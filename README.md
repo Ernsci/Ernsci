@@ -33,7 +33,7 @@ I build and maintain products under **ItsAzStudio**.
 - [**AZBounty**](https://github.com/Ernsci/AZBounty) — Free/open-source Paper/Folia bounty plugin with GUI, rewards, leaderboard, and anti-farm rules.
 - [**azstudio-intro**](https://github.com/Ernsci/azstudio-intro) — ItsAzStudio intro site.
 - [**StudyQuest**](https://github.com/Ernsci/studyquest-frontend) — StudyQuest web client (Next.js + Supabase); [API backend](https://github.com/Ernsci/studyquest-backend).
-- [**IT1A**](https://github.com/Ernsci/IT1A) — BSIT DORSU section website with activities, officers, students, and admin console.
+- [**Bible AI**](https://github.com/Ernsci/biblefront) — Bible AI web app; [frontend](https://github.com/Ernsci/biblefront) (HTML + Vercel) and [backend](https://github.com/Ernsci/bibleback) (OpenRouter + Bible API).
 
 ---
 
