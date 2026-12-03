@@ -13,6 +13,8 @@ I'm Chad Walter T. Brion (Ernsci) — an 18-year-old developer from the Philippi
 
 I build Minecraft plugins, Discord bots, and web apps. I also spend time on CTFs, ethical hacking, and controlled security experiments to understand systems from both sides and build better defenses.
 
+I build and maintain products under **ItsAzStudio**.
+
 ---
 
 ## What I Do
@@ -22,6 +24,23 @@ I build Minecraft plugins, Discord bots, and web apps. I also spend time on CTFs
 | **Minecraft Development** | Paper/Spigot/Folia plugins, server systems, plugin tooling |
 | **Bots & Web Apps** | Discord bots, dashboards, web apps with Node.js/TypeScript, Python, React/Next.js |
 | **Security** | CTFs, ethical hacking, web/app security, recon, and controlled lab experiments |
+
+---
+
+## Featured Projects
+
+- [**AZBans**](https://github.com/Ernsci/AZBans) — Free/open-source Paper punishment plugin with tempbans, mutes, warns, freeze, and history.
+- [**AZBounty**](https://github.com/Ernsci/AZBounty) — Free/open-source Paper/Folia bounty plugin with GUI, rewards, leaderboard, and anti-farm rules.
+- [**azstudio-intro**](https://github.com/Ernsci/azstudio-intro) — ItsAzStudio intro site.
+- [**StudyQuest**](https://github.com/Ernsci/studyquest-frontend) — StudyQuest web client (Next.js + Supabase); [API backend](https://github.com/Ernsci/studyquest-backend).
+- [**IT1A**](https://github.com/Ernsci/IT1A) — BSIT DORSU section website with activities, officers, students, and admin console.
+
+---
+
+## Currently Building / Learning
+
+- **Building:** ItsAzStudio products — Minecraft plugins, Discord bots, and web apps — and improving the free/open-source ones.
+- **Learning:** More web/app security through CTFs and ethical hacking labs, while getting better at building and defending real systems.
 
 ---
 
@@ -83,7 +102,11 @@ I build Minecraft plugins, Discord bots, and web apps. I also spend time on CTFs
 - Portfolio: [port.itsazstudio.xyz](https://port.itsazstudio.xyz/)
 - Store: [store.itsazstudio.xyz](https://store.itsazstudio.xyz/)
 - Docs: [docs.itsazstudio.xyz](https://docs.itsazstudio.xyz/)
+- BuiltByBit: [builtbybit.com/creators/erennix.633818](https://builtbybit.com/creators/erennix.633818/)
+- Buy Me a Coffee: [buymeacoffee.com/erennix](https://buymeacoffee.com/erennix)
 - Discord: [discord.gg/MwjpYSA5jg](https://discord.gg/MwjpYSA5jg)
+
+Best way to reach me: **Discord**.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ernsci&color=red&style=flat-square&label=Visitors" alt="Visitors" />
