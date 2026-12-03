@@ -31,7 +31,7 @@ I build and maintain products under **ItsAzStudio**.
 
 - [**AZBans**](https://github.com/Ernsci/AZBans) — Free/open-source Paper punishment plugin with tempbans, mutes, warns, freeze, and history.
 - [**AZBounty**](https://github.com/Ernsci/AZBounty) — Free/open-source Paper/Folia bounty plugin with GUI, rewards, leaderboard, and anti-farm rules.
-- [**azstudio-intro**](https://github.com/Ernsci/azstudio-intro) — ItsAzStudio intro site.
+- [**CloudBox**](https://github.com/Ernsci/CloudBox) — A local website database.
 - [**StudyQuest**](https://github.com/Ernsci/studyquest-frontend) — StudyQuest web client (Next.js + Supabase); [API backend](https://github.com/Ernsci/studyquest-backend).
 - [**Bible AI**](https://github.com/Ernsci/biblefront) — Bible AI web app; [frontend](https://github.com/Ernsci/biblefront) (HTML + Vercel) and [backend](https://github.com/Ernsci/bibleback) (OpenRouter + Bible API).
 
